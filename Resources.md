@@ -1,8 +1,17 @@
 # Angular 2
+ - [Official doc](https://angular.io/docs/ts/latest/)
  - "Become A Ninja With Angular 2" book
  - [Official Style Guide](https://angular.io/styleguide)
  - [CodeSchool Angular 2 course](https://www.codeschool.com/courses/accelerating-through-angular-2) (Only first level is FREE)
+ - [Free set of video courses](http://courses.angularclass.com/) also on Modern Javascript
  - [List of articles, tutorials, videos](http://www.angular2.com)
+
+# Angular Material 2
+ - Article: ["Build a Material Design app with Angular 2"](http://www.creativebloq.com/how-to/build-a-material-design-app-with-angular-2)
+
+# TypeScript
+ - [Official doc](http://www.typescriptlang.org/docs/tutorial.html)
+ - Book: "TypeScript Deep Dive" of Basarat Ali Syed
 
 # NPM
  - [NPM as build tool](https://www.pluralsight.com/courses/npm-build-tool-introduction)

@@ -13,6 +13,9 @@
  - [Official doc](http://www.typescriptlang.org/docs/tutorial.html)
  - Book: "TypeScript Deep Dive" of Basarat Ali Syed
 
+# RxJS
+ - Book: [rx-book](http://xgrommx.github.io/rx-book/)
+
 # NPM
  - [NPM as build tool](https://www.pluralsight.com/courses/npm-build-tool-introduction)
 

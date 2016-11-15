@@ -9,6 +9,9 @@
 # Angular Material 2
  - Article: ["Build a Material Design app with Angular 2"](http://www.creativebloq.com/how-to/build-a-material-design-app-with-angular-2)
 
+# Protobuf
+ - [Javascript manual](https://developers.google.com/protocol-buffers/docs/reference/javascript-generated#oneof)
+
 # TypeScript
  - [Official doc](http://www.typescriptlang.org/docs/tutorial.html)
  - Book: "TypeScript Deep Dive" of Basarat Ali Syed

@@ -17,7 +17,8 @@
  - Book: "TypeScript Deep Dive" of Basarat Ali Syed
 
 # RxJS
- - Book: [rx-book](http://xgrommx.github.io/rx-book/)
+ - Book: [rx-book v4](http://xgrommx.github.io/rx-book/)
+ - Angular uses version 5: [RxJS v5](http://reactivex.io/rxjs/)
 
 # NPM
  - [NPM as build tool](https://www.pluralsight.com/courses/npm-build-tool-introduction)

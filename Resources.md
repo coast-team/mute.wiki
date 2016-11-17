@@ -25,3 +25,6 @@
 
 # JSPM & Webpack
  - Article ["Jspm vs Webpack"](http://ilikekillnerds.com/2015/07/jspm-vs-webpack/)
+
+# Logging
+ - [How Logging Made me a Better Developer](http://vasir.net/blog/development/how-logging-made-me-a-better-developer)

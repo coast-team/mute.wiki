@@ -23,6 +23,8 @@ sudo passwd root
 - Edit `/etc/lightdm/lightdm.conf`
 - Set `autologin-user root`
 
-**pm2 setup**
+**pm2 issue fix**
 Use the following command for pm2 startup:
-`sudo pm2 startup systemd -u root`
+- `pm2 startup`
+- `pm2 save`
+- Edit: `/etc/systemd/system/pm2-pi.service` and comment out the following line: `#Type=forking`

@@ -22,3 +22,7 @@ sudo passwd root
 **Autologin on root**
 - Edit `/etc/lightdm/lightdm.conf`
 - Set `autologin-user root`
+
+**pm2 setup**
+Use the following command for pm2 startup:
+`sudo pm2 startup systemd -u root`

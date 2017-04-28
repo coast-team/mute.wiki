@@ -1,4 +1,3 @@
-# Production deploy
 We will install NGINX to serve MUTE web application (static files) optimized for production use:
 
 ## Prerequisites

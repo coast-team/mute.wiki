@@ -1,10 +1,10 @@
-# Production deploy
+Rapid MUTE deployment for demonstration purpose on Raspberry Pi for example.
 
-For successful production deployment we need:
-- `dist` folder with built MUTE application
+## Prerequisits
+- `dist` folder with MUTE built
 - [nvm](https://github.com/creationix/nvm) - Node Version Manager
-- Node.js >= 7.7.3
-- [PM2](http://pm2.keymetrics.io/) - advanced, production process manager for Node.js
+- NodeJS >= 7.7.3
+- [PM2](http://pm2.keymetrics.io/) - advanced, production process manager for NodeJS
 - [node-static](https://github.com/cloudhead/node-static) - rfc 2616 compliant HTTP static-file server
 
 ## Install
@@ -12,7 +12,6 @@ Install `nvm`, then execute:
 ```
 source ~/.bashrc
 nvm install node
-npm update -g
 npm install -g pm2
 pm2 startup
 npm install -g node-static
@@ -23,7 +22,7 @@ Check where `node-static` has been installed:
 ```
 which static
 ```
-For example we got `/MY_PATH/static` as a response fo the previous command. Then:
+For example we got `/MY_PATH/static` as a response for the previous command. Then:
 ```
 cd dist
 pm2 start --name mute /MY_PATH/static -- --host-address IP_ADDRESS --port 80 --gzip --spa

@@ -1,4 +1,4 @@
-We will install NGINX to serve MUTE web application (static files) optimized for production use:
+We will install NGINX to serve MUTE web application (static files) optimized for production.
 
 ## Prerequisites
 - Ubuntu 16.04

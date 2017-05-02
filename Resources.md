@@ -28,3 +28,9 @@
 
 # Logging
  - [How Logging Made me a Better Developer](http://vasir.net/blog/development/how-logging-made-me-a-better-developer)
+
+# Secure
+ - [An nginx config for 2017](https://certsimple.com/blog/nginx-http2-load-balancing-config]
+ - [How To Secure Nginx with Let's Encrypt on Ubuntu 16.04](https://www.digitalocean.com/community/tutorials/how-to-secure-nginx-with-let-s-encrypt-on-ubuntu-16-04)
+ - https://cipherli.st
+ - https://mozilla.github.io/server-side-tls/ssl-config-generator/

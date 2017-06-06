@@ -14,23 +14,40 @@
 ### Videos
 - [Philip Roberts: What the heck is the event loop anyway? | JSConf EU 2014](https://www.youtube.com/watch?v=8aGhZQkoFbQ&list=LLp6p3DKbukj34WdMk8CMLhQ&index=16)
 
+### Interactive courses
+- [Modern Javascript](http://courses.angularclass.com/courses/enrolled/84542)
+
 ## TypeScript
  - ["TypeScript Deep Dive" book by Basarat Ali Syed](https://github.com/basarat/typescript-book)
  - [Official doc](http://www.typescriptlang.org/docs/tutorial.html)
+
 
 ## Offline app
 - [Everything you need to know to create offline-first web apps](https://github.com/pazguille/offline-first)
 
 ## Angular 2
- - [Official doc](https://angular.io/docs/ts/latest/)
- - "Become A Ninja With Angular 2" book
- - [Official Style Guide](https://angular.io/styleguide)
- - [CodeSchool Angular 2 course](https://www.codeschool.com/courses/accelerating-through-angular-2) (Only first level is FREE)
- - [Free set of video courses](http://courses.angularclass.com/) also on Modern Javascript
- - [List of articles, tutorials, videos](http://www.angular2.com)
+### Doc
+- [Official doc](https://angular.io/docs/ts/latest/)
+- [List of articles, tutorials, videos](http://www.angular2.com)
+
+### Tutorials
+- [Quick start](https://angular.io/docs/ts/latest/quickstart.html)
+- http://learnangular2.com/
+
+### Interactive courses
+- [Angular 2 Fundamentals](http://courses.angularclass.com/p/angular-2-fundamentals)
+
+### Book
+- "Become A Ninja With Angular 2" book
+
+### Style
+- [Official Style Guide](https://angular.io/styleguide)
+
+### Paid
+- [CodeSchool Angular 2 course](https://www.codeschool.com/courses/accelerating-through-angular-2) (Only first level is FREE)
 
 ## Angular Material 2
- - Article: ["Build a Material Design app with Angular 2"](http://www.creativebloq.com/how-to/build-a-material-design-app-with-angular-2)
+- Article: ["Build a Material Design app with Angular 2"](http://www.creativebloq.com/how-to/build-a-material-design-app-with-angular-2)
 
 ## Protocol buffer
  - [Specification](https://developers.google.com/protocol-buffers/docs/proto3)

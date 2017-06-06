@@ -1,4 +1,6 @@
-# Development 
+## Offline app
+- [Everything you need to know to create offline-first web apps](https://github.com/pazguille/offline-first)
+
 ## Angular 2
  - [Official doc](https://angular.io/docs/ts/latest/)
  - "Become A Ninja With Angular 2" book

@@ -1,4 +1,8 @@
 ## JavaScript
+
+### Tutorials
+- [The Modern JavaScript Tutorial](https://javascript.info/)
+
 ### Articles
 - [A re-introduction to JavaScript (JS tutorial)](https://developer.mozilla.org/en-US/docs/Web/JavaScript/A_re-introduction_to_JavaScript)
 - [Elements of JavaScript Style](https://getpocket.com/a/read/1726470692)

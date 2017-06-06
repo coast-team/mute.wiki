@@ -13,6 +13,10 @@
 ### Videos
 - [Philip Roberts: What the heck is the event loop anyway? | JSConf EU 2014](https://www.youtube.com/watch?v=8aGhZQkoFbQ&list=LLp6p3DKbukj34WdMk8CMLhQ&index=16)
 
+## TypeScript
+ - ["TypeScript Deep Dive" book by Basarat Ali Syed](https://github.com/basarat/typescript-book)
+ - [Official doc](http://www.typescriptlang.org/docs/tutorial.html)
+
 ## Offline app
 - [Everything you need to know to create offline-first web apps](https://github.com/pazguille/offline-first)
 
@@ -31,10 +35,6 @@
  - [Specification](https://developers.google.com/protocol-buffers/docs/proto3)
  - [Google's implementation for JavaScript and many others](https://github.com/google/protobuf)
  - [Protocol Buffers for JavaScript & TypeScript](https://github.com/dcodeIO/ProtoBuf.js/)
-
-## TypeScript
- - [Official doc](http://www.typescriptlang.org/docs/tutorial.html)
- - ["TypeScript Deep Dive" book by Basarat Ali Syed](https://github.com/basarat/typescript-book)
 
 ## RxJS
  - [RxJS v5 official doc](http://reactivex.io/rxjs/)

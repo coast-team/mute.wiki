@@ -69,3 +69,12 @@
  - [How To Secure Nginx with Let's Encrypt on Ubuntu 16.04](https://www.digitalocean.com/community/tutorials/how-to-secure-nginx-with-let-s-encrypt-on-ubuntu-16-04)
  - https://cipherli.st
  - https://mozilla.github.io/server-side-tls/ssl-config-generator/
+
+## Browser
+### Books
+- [High Performance Browser Networking](https://hpbn.co/). Must read paragraphs are:
+  - Building Blocks of TCP
+  - Building Blocks of UDP
+  - Primer on Browser Networking
+  - WebSocket
+  - WebRTC

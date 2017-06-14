@@ -28,21 +28,17 @@
 - [Official doc](https://angular.io/docs/ts/latest/)
 - [List of articles, tutorials, videos](http://www.angular2.com)
 
-### Tutorials
+### Tutorials & Courses
 - [Quick start](https://angular.io/docs/ts/latest/quickstart.html)
 - http://learnangular2.com/
-
-### Interactive courses
 - [Angular 2 Fundamentals](http://courses.angularclass.com/p/angular-2-fundamentals)
+- [CodeSchool Angular 2 course](https://www.codeschool.com/courses/accelerating-through-angular-2) (Only first level is FREE)
 
 ### Book
 - "Become A Ninja With Angular 2" book
 
 ### Style
 - [Official Style Guide](https://angular.io/styleguide)
-
-### Paid
-- [CodeSchool Angular 2 course](https://www.codeschool.com/courses/accelerating-through-angular-2) (Only first level is FREE)
 
 ## Angular Material 2
 - Article: ["Build a Material Design app with Angular 2"](http://www.creativebloq.com/how-to/build-a-material-design-app-with-angular-2)

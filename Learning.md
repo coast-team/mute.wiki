@@ -1,7 +1,8 @@
 ## JavaScript
 
-### Tutorials
+### Tutorials & Courses
 - [The Modern JavaScript Tutorial](https://javascript.info/)
+- [Modern Javascript](http://courses.angularclass.com/courses/enrolled/84542)
 
 ### Articles
 - [A re-introduction to JavaScript (JS tutorial)](https://developer.mozilla.org/en-US/docs/Web/JavaScript/A_re-introduction_to_JavaScript)
@@ -13,9 +14,6 @@
 
 ### Videos
 - [Philip Roberts: What the heck is the event loop anyway? | JSConf EU 2014](https://www.youtube.com/watch?v=8aGhZQkoFbQ&list=LLp6p3DKbukj34WdMk8CMLhQ&index=16)
-
-### Interactive courses
-- [Modern Javascript](http://courses.angularclass.com/courses/enrolled/84542)
 
 ## TypeScript
  - ["TypeScript Deep Dive" book by Basarat Ali Syed](https://github.com/basarat/typescript-book)

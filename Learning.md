@@ -21,6 +21,7 @@
 
 ## Offline app
 - [Everything you need to know to create offline-first web apps](https://github.com/pazguille/offline-first)
+- https://mobile.angular.io/
 
 ## Angular 2
 **Doc**

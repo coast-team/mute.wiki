@@ -58,13 +58,17 @@
  - [RxJS v5 official doc](http://reactivex.io/rxjs/)
  - [Learn RxJS](https://github.com/btroncone/learn-rxjs)
 
+## Codemirror
+### Video
+- [Tutorial](https://github.com/codemirror/CodeMirror/wiki/Tutorials)
+
 ## NPM
  - [NPM as build tool](https://www.pluralsight.com/courses/npm-build-tool-introduction)
 
 ## Logging
  - [How Logging Made me a Better Developer](http://vasir.net/blog/development/how-logging-made-me-a-better-developer)
 
-# SSL/TLS
+## SSL/TLS
  - [An Nginx config for 2017](https://certsimple.com/blog/nginx-http2-load-balancing-config)
  - [How To Secure Nginx with Let's Encrypt on Ubuntu 16.04](https://www.digitalocean.com/community/tutorials/how-to-secure-nginx-with-let-s-encrypt-on-ubuntu-16-04)
  - https://cipherli.st

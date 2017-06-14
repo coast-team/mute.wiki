@@ -41,7 +41,9 @@
 - [Official Style Guide](https://angular.io/styleguide)
 
 ## Angular Material 2
-- Article: ["Build a Material Design app with Angular 2"](http://www.creativebloq.com/how-to/build-a-material-design-app-with-angular-2)
+**Article**
+- ["Build a Material Design app with Angular 2"](http://www.creativebloq.com/how-to/build-a-material-design-app-with-angular-2)
+- [Getting started guide](https://github.com/angular/material2/blob/master/guides/getting-started.md)
 
 ## Protocol buffer
  - [Specification](https://developers.google.com/protocol-buffers/docs/proto3)

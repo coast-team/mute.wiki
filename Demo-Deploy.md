@@ -8,7 +8,11 @@ Rapid MUTE deployment for demonstration purpose on Raspberry Pi for example.
 - [node-static](https://github.com/cloudhead/node-static) - rfc 2616 compliant HTTP static-file server
 
 ## Install
-Install `nvm`, then execute:
+Install `nvm`:
+
+    curl https://raw.githubusercontent.com/creationix/nvm/v0.30.2/install.sh | bash
+
+then execute:
 ```
 source ~/.bashrc
 nvm install node

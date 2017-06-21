@@ -5,10 +5,10 @@ We presume having a fresh installation of Raspbian OS and that the Raspberry Pi 
 ## Install
 Install NVM, NodeJS 7.10.0, PM2, Signaling server (sigver), HTTP server (live-server).
 ```shell
-wget -qO- https://raw.githubusercontent.com/creationix/nvm/v0.33.2/install.sh | bash &
-source ~/.bashrc &
-nvm install node v7.10.0 &
-npm install -g pm2, sigver, live-server
+wget -qO- https://raw.githubusercontent.com/creationix/nvm/v0.33.2/install.sh | bash &&
+source ~/.bashrc &&
+nvm install v7.10.0 &&
+npm install -g pm2 sigver live-server
 ```
 ## Build MUTE and Transmit
 Edit `~/mute/src/environment/environment.prod.ts` file.
@@ -21,6 +21,6 @@ export const environment = {
   storages: []
 }
 ```
-Run `npm run build`, then transmit all files and folders inside just generated `dist` folder to Raspberry Pi: `~/html`
+Run `npm run build`, then transmit all files and folders in the just generated `dist` folder to Raspberry Pi: `~/html`
 
 ## Run Servers

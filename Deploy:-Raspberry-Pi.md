@@ -26,7 +26,7 @@ Clone repository:
 git clone https://github.com/coast-team/mute.git
 ```
 
-Edit `~/mute/src/environment/environment.prod.ts` file.
+Edit `~/mute/src/environments/environment.prod.ts` file.
 ```
 export const environment = {
   production: true,

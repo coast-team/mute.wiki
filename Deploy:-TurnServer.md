@@ -53,3 +53,17 @@ or in damon:
 
 You can verify that your server is up and running with [Trickle ICE](https://webrtc.github.io/samples/src/content/peerconnection/trickle-ice/).
 
+You could add your Turn/Stun server in your `environment.ts` file:
+
+```javascript
+iceServers: [
+  {
+    urls: 'stun:example.turn.com:5349'
+  },
+  {
+    urls: ['turn:example.turn.com:5349?transport=udp', 'turn:example.turn.com:5349?transport=tcp'],
+    username: 'user',
+    credential: 'password'
+  }]
+```
+

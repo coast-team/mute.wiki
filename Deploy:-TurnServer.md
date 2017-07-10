@@ -48,7 +48,7 @@ You have to create a user in order to access your Turn server:
 
 You can launch your server with:
 `turnserver`
-or in damon:
+or in daemon:
 `turnserver -o`
 
 You can verify that your server is up and running with [Trickle ICE](https://webrtc.github.io/samples/src/content/peerconnection/trickle-ice/).
@@ -67,3 +67,38 @@ iceServers: [
   }]
 ```
 
+
+## Known issue with Mute:
+
+Sometimes, using Coturn as Turn and Stun server could create connection problems for your peers.
+You could launch two different instance of turnserver, one for each service.
+To do so, you could create a stunserver.conf file:
+
+```bash
+listening-port=3479
+tls-listening-port=5350
+
+listening-ip=your-ip-address
+
+relay-ip=your-ip-address
+external-ip=your-ip-address
+
+realm=yourdomain.com
+server-name=yourdomain.com
+
+# Database location
+userdb=/var/lib/turn/turndb
+
+# Add ssl certificate for your server
+cert=/etc/ssl/certificate.pem
+pkey=/etc/ssl/private.key
+
+no-stdout-log
+```
+And launch your instances with:
+
+`turnserver -S -c stunserver.conf -o`
+
+`turnserver --no-stun -c turnserver.conf -o`
+
+On LTE network, try to join a document is not working. However, if you create a document on LTE network and that other peers on Wifi join you, it should work.

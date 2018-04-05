@@ -1,4 +1,5 @@
-# Setup [Visual Studio Code](https://code.visualstudio.com/)
+# Setup IDEs
+## [Visual Studio Code](https://code.visualstudio.com/)
 
 **Extensions [Ctrl+Shift+x]**
 * markdownlint
@@ -17,9 +18,9 @@
 }
 ```
 
-# Setup [Atom](https://atom.io/)
+## [Atom](https://atom.io/)
 
-** Extensions (mandatory)
+**Extensions (mandatory)**
 * language-markdown
 * linter
 * linter-node-markdownlint

@@ -32,15 +32,3 @@ To get more help on the Angular CLI use `ng help` or go check out the [Angular C
     "editor.formatOnSave": true
 }
 ```
-
-## [Atom](https://atom.io/)
-
-**Extensions (mandatory)**
-* language-markdown
-* linter
-* linter-node-markdownlint
-* prettier-atom
-* linter-tslint
-* language-typescript
-
-If you have the atom-beautify extension installed, you have to disable beautification for markdown, CSS, SCSS and typescript, otherwise there will be conflicts.
